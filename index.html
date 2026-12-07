@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Netherlands Quiz</title>
+</head>
+<body id="body">
+    <div id="question-base">
+        <div class="title">
+            <div class="flag"> <!--Uudelleen käytetty elementti vanhasta projektista-->
+                    <div class="flag-red"></div>
+                    <div class="flag-white"></div>
+                    <div class="flag-blue"></div>
+                </div>
+            <h1>Netherlands Quiz</h1>
+            <div class="flag">
+                    <div class="flag-red"></div>
+                    <div class="flag-white"></div>
+                    <div class="flag-blue"></div>
+            </div>
+        </div>
+
+        <div id="questions">
+            <div class="question">
+                <h2 id="q1-text"></h2>
+                <div class="answer-options" id="q1-options">
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-a1" class="inputs">
+                        <label for="q1-a1" id="q1-a1-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-a2" class="inputs">
+                        <label for="q1-a2" id="q1-a2-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q1" id="q1-a3" class="inputs">
+                        <label for="q1-a3" id="q1-a3-label"></label>
+                    </div>
+                </div>
+                <output id="q1-output" class="hidden"></output>
+            </div>
+
+            <div class="question">
+                <h2 id="q2-text"></h2>
+                <div class="answer-options" id="q2-options">
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-a1" class="inputs">
+                        <label for="q2-a1" id="q2-a1-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-a2" class="inputs">
+                        <label for="q2-a2" id="q2-a2-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q2" id="q2-a3" class="inputs">
+                        <label for="q2-a3" id="q2-a3-label"></label>
+                    </div>
+                </div>
+                <output id="q2-output" class="hidden"></output>
+            </div>
+
+            <div class="question">
+                <h2 id="q3-text"></h2>
+                <div class="answer-options" id="q3-options">
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-a1" class="inputs">
+                        <label for="q3-a1" id="q3-a1-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-a2" class="inputs">
+                        <label for="q3-a2" id="q3-a2-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q3" id="q3-a3" class="inputs">
+                        <label for="q3-a3" id="q3-a3-label"></label>
+                    </div>
+                </div>
+                <output id="q3-output" class="hidden"></output>
+            </div>
+
+            <div class="question">
+                <h2 id="q4-text"></h2>
+                <div class="answer-options" id="q4-options">
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-a1" class="inputs">
+                        <label for="q4-a1" id="q4-a1-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-a2" class="inputs">
+                        <label for="q4-a2" id="q4-a2-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q4" id="q4-a3" class="inputs">
+                        <label for="q4-a3" id="q4-a3-label"></label>
+                    </div>
+                </div>
+                <output id="q4-output" class="hidden"></output>
+            </div>
+
+            <div class="question">
+                <h2 id="q5-text"></h2>
+                <div class="answer-options" id="q5-options">
+                    <div class="option">
+                        <input type="radio" name="q5" id="q5-a1" class="inputs">
+                        <label for="q5-a1" id="q5-a1-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q5" id="q5-a2" class="inputs">
+                        <label for="q5-a2" id="q5-a2-label"></label>
+                    </div>
+
+                    <div class="option">
+                        <input type="radio" name="q5" id="q5-a3" class="inputs">
+                        <label for="q5-a3" id="q5-a3-label"></label>
+                    </div>
+                </div>
+                <output id="q5-output" class="hidden"></output>
+            </div>
+            <button id="check-button">Submit answers</button>
+            <br>
+            <button onclick="location.reload()" title="Reloads the page with new questions">Reset questions</button>
+            <br>
+            <br>
+            <output id="output" class="hidden"></output>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,178 @@
+{
+    "questions" : [
+        {
+            "question": "What is the capital of the Netherlands?",
+            "answer": "Amsterdam",
+            "options": ["Eindhoven", "Amsterdam", "Utrecht"],
+            "fact": "Amsterdam became the capital in 1806 because of its historical wealth and prominance."
+        },
+        {
+            "question": "What is the official language of The Netherlands?",
+            "answer": "Dutch",
+            "options": ["Dutch", "French", "German"],
+            "fact": "Dutch is the only official language in the Netherlands, but there are several recognized regional and minority languages."
+        },
+        {
+            "question": "What is the capital of North Brabant?",
+            "answer": "'s-Hertogenbosch",
+            "options": ["Eindhoven", "'s-Hertogenbosch", "Tilburg"],
+            "fact": "'s-Hertogenbosch became the capital Of North Brabant in 1815 when the province was established."
+        },
+        {
+            "question": "What is the capital of North Holland?",
+            "answer": "Haarlem",
+            "options": ["Amsterdam", "Haarlem", "Alkmaar"],
+            "fact": "Haarlem became the capital of North Holland in 1840 the province of Holland was split into North and South Holland. The city of Haarlem actively pushed to become the capital instead of its rival city Ansterdam."
+        },
+        {
+            "question": "What is the capital of South Holland?",
+            "answer": "The Hague",
+            "options": ["The Hague", "Rotterdam", "Gouda"],
+            "fact": "The Hague became the capital of South Holland in 1840 the province of Holland was split into North and South Holland. By then The Hague had already served as a political center of the region for centuries."
+        },
+        {
+            "question": "What is the capital of Drenthe?",
+            "answer": "Assen",
+            "options": ["Assen", "Hoogeveen", "Meppel"],
+            "fact": "Assen became the capital of Drenthe in 1814 when the province was established. It was chosen because of its central location in the region."
+        },
+        {
+            "question": "What is the capital of Flevoland?",
+            "answer": "Lelystad",
+            "options": ["Lelystad", "Almere", "Zeewolde"],
+            "fact": "Lelystad became the capital of the youngest Dutch province of Flevoland when the province was established in 1986. The city was designed to be a cenral hub and capital."
+        },
+        {
+            "question": "What is the capital of Friesland?",
+            "answer": "Leeuwarden",
+            "options": ["Leeuwarden", "Sneek", "Sloten"],
+            "fact": "Leeuwarden became the capital of Friesland around 1504 because of its central location in the region and growing political role."
+        },
+        {
+            "question": "What is the capital of Gelderland?",
+            "answer": "Arnhem",
+            "options": ["Arnhem", "Nijmegen", "Apeldoorn"],
+            "fact": "Arnhem became the capital of Gelderland in 1817 because it had already served as an administrative hub for the region for a long time."
+        },
+        {
+            "question": "What is the capital of Groningen?",
+            "answer": "Groningen",
+            "options": ["Veendam", "Groningen", "Delfzijl"],
+            "fact": "Groningen has been the dominant center of its region since the late Middle Ages. It became the capital of its self named province in 1795."
+        },
+        {
+            "question": "What is the capital of Limburg?",
+            "answer": "Maastricht",
+            "options": ["Maastricht", "Venlo", "Heerlen"],
+            "fact": "Maastricht became the capital of Limburg in 1815 because of its position as an established administrative center in its region."
+        },
+        {
+            "question": "What is the capital of Overijssel?",
+            "answer": "Zwolle",
+            "options": ["Enschede", "Almelo", "Zwolle"],
+            "fact": "Zwolle became the capital of Overijssel in 1798 because of its central location."
+        },
+        {
+            "question": "What is the capital of Utrecht?",
+            "answer": "Utrecht",
+            "options": ["Amersfoort", "Utrecht", "Zeist"],
+            "fact": "Utrecht has been the major city in its area since the late 7th century and was thus chosen as the capital when the modern province of Utrecht was created in 1814"
+        },
+        {
+            "question": "What is the capital of Zeeland?",
+            "answer": "Middelburg",
+            "options": ["Goes", "Vlissingen", "Middelburg"],
+            "fact": "Middelburg became the capital of Zeeland in 1574 because of its wealth and central location."
+        },
+        {
+            "question": "What is the Dutch national color?",
+            "answer": "Orange",
+            "options": ["Orange", "Red", "Blue"],
+            "fact": "Orange has been a symbol of Dutch independence since 1568 when William of Orange led the revolt against Spanish rule."
+        },
+        {
+            "question": "Which flower is the Netherlands famous for?",
+            "answer": "Tulips",
+            "options": ["Daisies", "Roses", "Tulips"],
+            "fact": "The Netherlands is the world's largest exporter of tulips, exporting billions of tulip bulbs every year."
+        },
+        {
+            "question": "Who is the king of the Netherlands? (2026)",
+            "answer": "Willem-Alexander",
+            "options": ["Willem-Alexander", "Mark Rutte", "Rob Jetten"],
+            "fact": "Willem-Alexander is the 7th monarch of the modern Kingdom of the Netherlands. He has been the monarch since 2013."
+        },
+        {
+            "question": "What was the name of the largely profitable Dutch trading company operating in 1602-1799?",
+            "answer": "Dutch East India Company (VOC)",
+            "options": ["ASML Holding N.V.", "Dutch East India Company (VOC)", "Koninklijke Philips N.V."],
+            "fact": "Dutch East India Company (VOC) was onbe of the world's first joint-stock companies. At its peak it was valued at around 1 billion euros (adjusting for inflation)."
+        },
+        {
+            "question": "In which city was ASML founded in?",
+            "answer": "Eindhoven",
+            "options": ["Amsterdam", "Eindhoven", "Rotterdam"],
+            "fact": "ASML was founded in 1984 in Eindhoven. It was originally a joint venture between the also Eindhoven based Philips and ASM International"
+        },
+        {
+            "question": "In which province was the famous Dutch painter Vincent van Gogh born?",
+            "answer": "North Brabant",
+            "options": ["North Brabant", "North Holland", "Limburg"],
+            "fact": "Vincent van Gogh was born in 1853 in Zundert, North Brabant"
+        },
+        {
+            "question": "Which one of these companies is NOT Dutch?",
+            "answer": "Siemens",
+            "options": ["Shell", "Philips", "Siemens"],
+            "fact": "Siemens is a German company."
+        },
+        {
+            "question": "What is the population of the Netherlands? (2026)",
+            "answer": "18 million",
+            "options": ["18 million", "36 million", "8 million"],
+            "fact": "The population of Netherands is approximately 18.13 million as of January 2026."
+        },
+        {
+            "question": "Which one of these is NOT a Dutch supermarket chain?",
+            "answer": "Globus",
+            "options": ["Albert Heijn", "Jumbo", "Globus"],
+            "fact": "Globus is a German retail company."
+        },
+        {
+            "question": "Which city is known as the political capital of the Netherlands?",
+            "answer": "The Hague",
+            "options": ["The Hague", "Amsterdam", "Rotterdam"],
+            "fact": "The Dutch parliament, Supreme Court, Council of State, royal residences, International Court of Justice and most foreign embassies in the Netherlands are all located in The Hague."
+        },
+        {
+            "question": "What is the largest lake in the Netherlands?",
+            "answer": "Lake IJssel",
+            "options": ["Lake IJssel", "Lake Ammer", "Gooi Lake"],
+            "fact": "Lake IJssel is a shallow but big lake covering over 1000km²"
+        },
+        {
+            "question": "What is the longest river in the Netherlands?",
+            "answer": "Rhine",
+            "options": ["Rhine", "Meuse", "Scheldt"],
+            "fact": "The Rhine is a long river spanning over multiple countries with a total length of around 1223km. Around 161km of the river runs through the Netherlands."
+        },
+        {
+            "question": "Approximately how many bikes are there in the Netherlands? (2026)",
+            "answer": "24 million",
+            "options": ["18 million", "8 million", "24 million"],
+            "fact": "There are more bikes than people in the Netherlands."
+        },
+        {
+            "question": "Where is the ASML headquarters located?",
+            "answer": "Veldhoven",
+            "options": ["The Hague", "Veldhoven", "Eindhoven"],
+            "fact": "ASML moved to Veldhoven in 1985. Veldhoven is located just southwest of Eindhoven where ASML was first founded."
+        },
+        {
+            "question": "What does the Dutch word 'gezelligheid' mean?",
+            "answer": "The warm feeling of togetherness",
+            "options": ["The feeling of having nothing to do", "The awkwardness of first love", "The warm feeling of togetherness"],
+            "fact": "The word gezelligheid comes from the word gezel which originally meant friend or companion"
+        }
+    ]
+}
