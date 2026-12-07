@@ -1,4 +1,4 @@
-# 🇳🇱 Netherlands Quiz
+# Netherlands Quiz
 
 A multiple-choice quiz about the Netherlands, created as part of the **Asiakaspuolen web-ohjelmointi (Client-side Web Programming)** course.
 The project is built using HTML, CSS and JavaScript. It features randomized questions, shuffled answer options and automatic answer checking.
