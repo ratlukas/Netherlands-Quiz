@@ -26,24 +26,40 @@ The project is built using HTML, CSS and JavaScript. It features randomized ques
 ## Project Structure
 
 ```text
-assignment_2/
+Netherlands-Quiz/
 │
-├── index.html
-├── style.css
-├── script.js
-├── questions.json
-└── README.md
+├── index.html       # Quiz structure
+├── style.css        # Styling and layout
+├── script.js        # Quiz functionality
+└── questions.json   # Questions, answers and facts
 ```
 
 ## How to Run
 
-1. Clone or download the course repository.
-2. Navigate to the `assignment_2` directory.
-3. Open the project using Visual Studio Code.
-4. Start a local server using the Live Server extension.
-5. Open the provided local URL in your browser.
+### 1. Clone the repository
 
-**Note:** Won't work without a local server because the project uses the Fetch API to load `questions.json`.
+```bash
+git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
+```
+
+### 2. Open the project
+
+Navigate to the project directory:
+
+```bash
+cd Netherlands-Quiz
+```
+
+### 3. Run the quiz
+
+Since the project uses the JavaScript Fetch API to retrieve `questions.json`, it needs to run through a local web server.
+
+For example, you can use the **Live Server** extension in Visual Studio Code:
+
+1. Open the project folder in VS Code.
+2. Install the Live Server extension if you haven't already.
+3. Right-click `index.html`.
+4. Select **Open with Live Server**.
 
 ## How to Play
 
@@ -80,7 +96,3 @@ Each question contains:
 - `options` – Three possible answers.
 - `answer` – The correct answer.
 - `fact` – An additional fact displayed when the user answers incorrectly.
-
-##  License
-
-This project is open source and available for personal and educational use.
