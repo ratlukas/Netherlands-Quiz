@@ -34,7 +34,19 @@ Netherlands-Quiz/
 └── questions.json   # Questions, answers and facts
 ```
 
-## How to Run
+##  How to Play
+
+1. Visit the [Netherlands Quiz](https://ratlukas.github.io/Netherlands-Quiz/) site.
+2. Answer the five randomly generated questions.
+3. Select one answer for each question.
+4. Click **Submit answers** to check your results.
+5. Review the correct answers and additional facts.
+6. Check your final score.
+7. Click **Reset questions** to try again.
+
+### Alternitve
+
+If you want to run the quiz from your own device instead
 
 ### 1. Clone the repository
 
@@ -52,7 +64,7 @@ cd Netherlands-Quiz
 
 ### 3. Run the quiz
 
-Since the project uses the JavaScript Fetch API to retrieve `questions.json`, it needs to run through a local web server.
+#### Since this project uses the JavaScript Fetch API to retrieve `questions.json`, it won't run without a local web server.
 
 For example, you can use the **Live Server** extension in Visual Studio Code:
 
@@ -60,15 +72,6 @@ For example, you can use the **Live Server** extension in Visual Studio Code:
 2. Install the Live Server extension if you haven't already.
 3. Right-click `index.html`.
 4. Select **Open with Live Server**.
-
-## How to Play
-
-1. Answer the five randomly generated questions.
-2. Select one answer for each question.
-3. Click **Submit answers** to check your results.
-4. Review the correct answers and additional facts.
-5. Check your final score.
-6. Click **Reset questions** to try again.
 
 ## Question Database
 
