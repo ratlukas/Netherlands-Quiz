@@ -48,13 +48,13 @@ Netherlands-Quiz/
 
 If you want to run the quiz from your own device instead
 
-### 1. Clone the repository
+#### 1. Clone the repository
 
 ```bash
 git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
 ```
 
-### 2. Open the project
+#### 2. Open the project
 
 Navigate to the project directory:
 
@@ -62,9 +62,9 @@ Navigate to the project directory:
 cd Netherlands-Quiz
 ```
 
-### 3. Run the quiz
+#### 3. Run the quiz
 
-#### Since this project uses the JavaScript Fetch API to retrieve `questions.json`, it won't run without a local web server.
+##### Since this project uses the JavaScript Fetch API to retrieve `questions.json`, it won't run without a local web server.
 
 For example, you can use the **Live Server** extension in Visual Studio Code:
 
