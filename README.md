@@ -3,6 +3,12 @@
 A multiple-choice quiz about the Netherlands, created as part of the **Asiakaspuolen web-ohjelmointi (Client-side Web Programming)** course.
 The project is built using HTML, CSS and JavaScript. It features randomized questions, shuffled answer options and automatic answer checking.
 
+## Play Online
+
+**[Click here to play the Netherlands Quiz](https://ratlukas.github.io/Netherlands-Quiz/)**
+
+The website is hosted using **GitHub Pages**, so you can play the quiz directly in your browser without downloading the project or setting up a local server.
+
 ## Features
 
 - **Randomized questions** – 5 questions are randomly selected from a question database.
